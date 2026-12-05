@@ -48,6 +48,7 @@ pred.cp, pred.ce
 | Paracetamol | `AllegaertParacetamol` | Allegaert et al. BMC Anesthesiol 2014;14:77 (3-compartment; pregnancy / surgery / ICU settings) |
 | Midazolam | `ZomorodiMidazolam` | Zomorodi et al. Anesthesiology 1998;89:1418 (3-compartment; simple or BSA-adjusted) |
 | Lidocaine | `KuipersLidocaine` | Kuipers et al. Anesthesiology 2001;94:566 (3-compartment; models A–D, cardiac-output covariate) |
+| Morphine | `SartonMorphine` | Sarton et al. Anesthesiology 2000;93:1245 (3-compartment; sex-specific ke0/AC50, pain threshold or tolerance PD in mA, IIV) |
 
 ## Contributing
 

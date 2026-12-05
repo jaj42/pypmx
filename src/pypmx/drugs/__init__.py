@@ -4,6 +4,7 @@ from .dexmedetomidine import Dyck as DyckDexmedetomidine
 from .dexmedetomidine import Hannivoort as HannivoortDexmedetomidine
 from .lidocaine import Kuipers as KuipersLidocaine
 from .midazolam import Zomorodi as ZomorodiMidazolam
+from .morphine import Sarton as SartonMorphine
 from .noradrenaline import Noradrenaline
 from .paracetamol import Allegaert as AllegaertParacetamol
 from .propofol import Eleveld as EleveldPropofol
@@ -39,6 +40,7 @@ all = [
     GrassinDelyleTranexamicAcid,
     Noradrenaline,
     PaedfusorPropofol,
+    SartonMorphine,
     SchniderPropofol,
     SuPropofolHemodynamics,
     SuPropofolRemifentanilHemodynamics,
