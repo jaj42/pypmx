@@ -1,6 +1,3 @@
-# Local
-newdrugs
-
 # Byte-compiled / optimized files
 __pycache__/
 *.py[cod]
