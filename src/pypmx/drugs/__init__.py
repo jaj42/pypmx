@@ -2,6 +2,9 @@ from .alfentanil import Maitre as MaitreAlfentanil
 from .cefazolin import Lanoiselee as Cefazolin
 from .dexmedetomidine import Dyck as DyckDexmedetomidine
 from .dexmedetomidine import Hannivoort as HannivoortDexmedetomidine
+from .ketamine import Clements as ClementsKetamine
+from .ketamine import Domino as DominoKetamine
+from .ketamine import Hijazi as HijaziKetamine
 from .lidocaine import Kuipers as KuipersLidocaine
 from .midazolam import Zomorodi as ZomorodiMidazolam
 from .morphine import Sarton as SartonMorphine
@@ -27,8 +30,11 @@ from .tranexamic_acid import GrassinDelyle as GrassinDelyleTranexamicAcid
 all = [
     AllegaertParacetamol,
     Cefazolin,
+    ClementsKetamine,
+    DominoKetamine,
     DyckDexmedetomidine,
     HannivoortDexmedetomidine,
+    HijaziKetamine,
     KatariaPropofol,
     KuipersLidocaine,
     MaitreAlfentanil,
