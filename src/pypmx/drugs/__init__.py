@@ -8,7 +8,9 @@ from .ketamine import Hijazi as HijaziKetamine
 from .lidocaine import Kuipers as KuipersLidocaine
 from .midazolam import Zomorodi as ZomorodiMidazolam
 from .morphine import Sarton as SartonMorphine
-from .noradrenaline import Noradrenaline
+from .noradrenaline import Joachim as JoachimNoradrenaline
+from .noradrenaline import Li as LiNoradrenaline
+from .noradrenaline import Noradrenaline as Noradrenaline  # historical name
 from .paracetamol import Allegaert as AllegaertParacetamol
 from .propofol import Eleveld as EleveldPropofol
 from .propofol import Kataria as KatariaPropofol
@@ -35,8 +37,10 @@ all = [
     DyckDexmedetomidine,
     HannivoortDexmedetomidine,
     HijaziKetamine,
+    JoachimNoradrenaline,
     KatariaPropofol,
     KuipersLidocaine,
+    LiNoradrenaline,
     MaitreAlfentanil,
     MarshPropofol,
     MintoRemifentanil,
@@ -44,7 +48,6 @@ all = [
     EleveldRemifentanil,
     GeptsSufentanil,
     GrassinDelyleTranexamicAcid,
-    Noradrenaline,
     PaedfusorPropofol,
     SartonMorphine,
     SchniderPropofol,

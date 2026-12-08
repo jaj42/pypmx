@@ -42,7 +42,8 @@ pred.cp, pred.ce
 | Propofol + remifentanil (haemodynamics) | `SuPropofolRemifentanilHemodynamics`, `SuPropofolRemifentanilHemodynamicsVariant` | Su et al. |
 | Sufentanil | `GeptsSufentanil` | Gepts et al. Anesthesiology 1995;83:1194 (Fresenius ke0 0.112) |
 | Dexmedetomidine | `HannivoortDexmedetomidine`, `DyckDexmedetomidine` | Hannivoort et al.; Dyck et al. |
-| Noradrenaline | `Noradrenaline` | 2-compartment with endogenous production, lag and MAP Emax PD (`simulate(...).effect`) |
+| Noradrenaline | `JoachimNoradrenaline` (alias `Noradrenaline`) | Joachim: 2-compartment with endogenous production, lag and MAP Emax PD (`simulate(...).effect`); amounts in nmol, or µg of tartrate with `amount_unit="ug"` |
+| Noradrenaline | `LiNoradrenaline` | Li et al. Clin Pharmacokinet 2024;63:1597 (2-compartment, endogenous production, lag; age and propofol Cp on CL; IIV; `amount_unit` as above) |
 | Cefazolin | `Cefazolin` | Lanoiselée et al. Sci Rep 2021;11:19763 (optional `CrCL` covariate) |
 | Tranexamic acid | `GrassinDelyleTranexamicAcid` | Grassin-Delyle et al. BJA 2022;128:465 (2-compartment, IV only) |
 | Paracetamol | `AllegaertParacetamol` | Allegaert et al. BMC Anesthesiol 2014;14:77 (3-compartment; pregnancy / surgery / ICU settings) |
